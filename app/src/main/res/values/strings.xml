@@ -1,0 +1,14 @@
+<resources>
+        <string name="app_name">Cupid Booth 💘</string>
+        <string name="btn_start">Take a Cupid!</string>
+        <string name="btn_help">Help (CS WhatsApp)</string>
+        <string name="btn_open_image">Open Image</string>
+        <string name="logo_desc">Logo Cupid Booth</string>
+        <string name="frame_1">Frame 1</string>
+        <string name="frame_2">Frame 2</string>
+        <string name="frame_3">Frame 3</string>
+        <string name="frame_4">Frame 4</string>
+
+
+
+</resources>

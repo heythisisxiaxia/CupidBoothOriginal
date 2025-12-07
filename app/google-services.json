@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68750240929",
+    "project_id": "cupidbooth-8fd09",
+    "storage_bucket": "cupidbooth-8fd09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68750240929:android:a8dd0bf5b0a88b2b5ed4e0",
+        "android_client_info": {
+          "package_name": "com.example.cupidbooth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCz87A_UJThA0Bs7a9dzrV3HeE-2NqFXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
